@@ -2,7 +2,7 @@
 
 | Field | Value |
 |-------|-------|
-| **Status** | In Progress — Brainstorming |
+| **Status** | In Review — Awaiting Sign-off |
 | **Owner** | @chiragIGG |
 | **Started** | 2026-03-12 |
 
@@ -29,6 +29,12 @@ PowerAPI has two credit types:
 | Document | Description |
 |----------|-------------|
 | [Upgrade/Downgrade Matrix](./upgrade-downgrade-matrix.md) | Full matrix of what happens to both credit types across all upgrade, downgrade, and special scenarios |
+
+## Open Questions
+
+- [ ] What happens to add-on credits on cancellation? (Forfeit / Use until period end / Refund)
+- [ ] Immediate downgrade vs scheduled downgrade — which is default?
+- [ ] Annual → Monthly mid-term: allow immediate or force annual completion?
 
 ## Related Decisions
 
